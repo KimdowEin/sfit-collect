@@ -1,0 +1,10 @@
+[package]
+name = "sfit-collect"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bitflags = "2.11.1"
+
+[build-dependencies]
+cc = "1.2"
